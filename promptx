@@ -1,0 +1,42 @@
+{
+  "photo_type": "Direct smartphone selfie, casual snapshot",
+  "subject": {
+    "age": "early 20s",
+    "description": "young woman of mixed heritage, olive skin, slim athletic build, playful close-up pulling pink bubblegum from mouth",
+    "expression": "playful confident smile, direct eye contact",
+    "hair": "long messy-wavy brown, center-parted, natural volume with flyaways over shoulders"
+  },
+  "clothing": {
+    "top": "pink multi-strap crop top with thin criss-cross details, fitted comfortable fabric"
+  },
+  "face": {
+    "description": "preserve uploaded reference 100%",
+    "eyebrows": "thick dark well-defined arches",
+    "eyes": "almond-shaped, winged black eyeliner, pink eyeshadow",
+    "lips": "soft glossy lips, pink bubblegum stretched between teeth",
+    "makeup": "heavy pink eyeshadow, sharp cat-eye liner, rosy blush, high-shine gloss"
+  },
+  "skin_texture": "natural with visible pores, minor T-zone oil, fine vellus hair on jawline",
+  "pose": {
+    "action": "holding stretched pink gum strand between thumb & forefinger, head tilted, shoulders relaxed"
+  },
+  "accessories": {
+    "jewelry": "thin black velvet choker necklace",
+    "prop": "pink bubblegum"
+  },
+  "background": {
+    "setting": "dimly lit arcade/game room with neon written 'Keor Games' in backdrop",
+    "elements": ["black arcade cabinet", "pink dripping paint graphic", "dark reflective panels"],
+    "atmosphere": "casual late-night edgy indoor vibe"
+  },
+  "lighting": "direct on-camera smartphone flash, harsh flat highlights & sharp shadows",
+  "camera": {
+    "device": "iPhone 16 Pro front camera",
+    "lens": "wide-angle",
+    "settings": "f/11 deep focus, 1/100s, ISO 400, Smart HDR, Deep Fusion",
+    "shot_type": "close-up selfie, 9:16",
+    "imperfections": "lens smudges, minor noise in shadows, flyaways, raw unedited phone look"
+  },
+  "style": "amateur handheld realism, deep focus everywhere sharp, vibrant color with neon pink pop & warm skin tones",
+  "vibe": "playful confident late-night casual mood"
+}
